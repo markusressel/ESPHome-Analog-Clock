@@ -24,6 +24,6 @@ jobs:
           python-version: "3.15"
 
       - name: ESPHome Builder
-        uses: esphome/build-action@v8.1.0
+        uses: esphome/build-action@v8.2.0
         with:
           yaml-file: examples/_local.yaml
